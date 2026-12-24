@@ -119,4 +119,18 @@ Memastikan sistem dapat mencatat aktivitas autentikasi berhasil.
 
 ---
 
+## 🔍 Log Analysis
+Setelah melakukan SSH login simulation dilanjutkan pemeriksaan authentication log.
+#### - Detect Failed Login 
+  Mencari seluruh aktivitas autentikasi SSH yang gagal 
+  ```bash
+  sudo grep -i "Failed password" /var/log/auth.log
+  ```
+  Menghitung jumlah aktivitas login yang gagal
+  ```bash
+  sudo grep -c "Failed password" /var/log/auth.log
+  ```
+  [gambar ss]
+  
+#### - Detect Successful Login
 
