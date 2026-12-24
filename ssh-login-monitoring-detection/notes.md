@@ -158,3 +158,31 @@ Setelah melakukan SSH login simulation dilanjutkan pemeriksaan authentication lo
 | 2026-12-24 15:54:15 | 10.10.10.1 | kali | Wrong password | Failed |
 | 2026-12-24 16:02:22 | 10.10.10.1 | kali | Accepted password | Success |
 
+#### Analysis struktur dari baris log :
+```bash
+2026-12-24T15:40:37 .684660+07:00 kali sshd-session[11727]: Failed password for invalid user hacker from 10.10.10.1 port 60224 ssh2
+```
+- 2026-12-24T15:40:37 .684660+07:00 → Waktu (Tanggal dan jam kejadian)
+- kali → Hostname
+- sshd-session[11727] → sshd-session (Service), 11727 (Process ID/PID)
+- Failed password for invalid user hacker → Ada percobaan login tapi usernya tidak ada di sistem)
+- from 10.10.10.1 port 60224 ssh2 → 10.10.10.1 (IP penyerang/pengirim), port 60224 (Port acak di sisi pengirim yang dipakai untuk koneksi), ssh2 (protokol yang digunakan SSH versi 2)
+
+```bash
+2026-12-24T15:53:51 .240853+07:00 kali sshd-session[18132]: Failed password for kali from 10.10.10.1 port 24960 ssh2
+```
+- 2026-12-24T15:53:51 .240853+07:00 → Waktu (Tanggal dan jam kejadian)
+- kali → Hostname
+- sshd-session[18132] → sshd-session (Service), 18132 (PID)
+- Failed password for kali → Ada percobaan login ke user kali yang gagal karena password salah
+- from 10.10.10.1 port 24960 ssh2 → 10.10.10.1 (IP penyerang/pengirim), port 24960 (Port acak di sisi pengirim yang dipakai untuk koneksi), ssh2 (Protokol yang digunakan SSH versi 2)
+
+```bash
+2026-12-24T16:02:22 .953669+07:00 kali sshd-session[22362]: Accepted password for kali from 10.10.10.1 port 35742 ssh2
+```
+- 2026-12-24T16:02:22 .953669+07:00 → Waktu (Tanggal dan jam kejadian)
+- kali → Hostname
+- sshd-session[22362] → sshd-session (Service), 22362 (PID)
+- Accepted password for kali → Ada percobaan login ke user kali yang berhasil
+- from 10.10.10.1 port 35742 ssh2 → 10.10.10.1 (IP pengirim/penyerang), port 35742 (Port acak di sisi pengirim yang dipakai untuk koneksi), ssh2 (SSH versi 2)
+
