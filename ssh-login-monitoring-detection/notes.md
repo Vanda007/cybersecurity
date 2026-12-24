@@ -78,7 +78,7 @@ Pengujian dilakukan dengan mensimulasikan tiga kondisi autentikasi yaitu :
    ```bash
    ssh hacker@10.10.10.16
    ```
-   [gambar ss]
+   ![img](screenshots/Scenario%201.png)
    
    #### Analysis :
    Sistem menerima permintaan autentikasi menggunakan username hacker. Karena username tersebut. tidak terdaftar, proses autentikasi gagal.
@@ -94,7 +94,7 @@ Pengujian dilakukan dengan mensimulasikan tiga kondisi autentikasi yaitu :
    ```bash
    ssh kali@10.10.10.16
    ```
-   [gambar ss]
+   ![img](screenshots/Scenario%202.png)
    
    #### Analysis :
    Sistem mengenali username kali, tetapi autentikasi gagal karena password yang diberikan tidak sesuai.
@@ -110,7 +110,7 @@ Memastikan sistem dapat mencatat aktivitas autentikasi berhasil.
    ```bash
    ssh kali@10.10.10.16
    ```
-   [gambar ss]
+   ![img](screenshots/Scenario%203.png)
    
    #### Analysis :
    Autentikasi berhasil karena username dan password sesuai dengan akun yang terdaftar pada sistem.
@@ -134,7 +134,7 @@ Setelah melakukan SSH login simulation dilanjutkan pemeriksaan authentication lo
   ```bash
   sudo grep -c "Failed password" /var/log/auth.log
   ```
-  [gambar ss]
+  ![img](screenshots/Failed%20Login.png)
   
 #### - Detect Successful Login
    Mencari aktivitas autentikasi SSH yang berhasil
@@ -146,7 +146,7 @@ Setelah melakukan SSH login simulation dilanjutkan pemeriksaan authentication lo
    ```bash
    sudo grep -c "Accepted" /var/log/auth.log
    ```
-   [gambar ss]
+   ![img](screenshots/Successful%20Login.png)
    
 ---
 
