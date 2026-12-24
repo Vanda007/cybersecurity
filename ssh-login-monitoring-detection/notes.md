@@ -16,3 +16,18 @@ Pengujian dilakukan dengan mensimulasikan tiga kondisi autentikasi yaitu :
 - Mengidentifikasi username dan source IP address
 - Melakukan investigasi terhadap aktivitas autentikasi
 - Menetukan tingkat severity berdasarkan hasil analisis
+
+---
+
+## 🖥️ Lab Environment
+| Komponen | Konfigurasi |
+| :--- | :--- |
+| Host OS | Windows 11 |
+| Virtualization | VirtualBox |
+| Linux Server | Kali Linux |
+| SSH Service | OpenSSH |
+| SSH Port | 22 |
+| Log File | `/var/log/auth.log` |
+| Monitoring Tool | Linux Terminal |
+
+
