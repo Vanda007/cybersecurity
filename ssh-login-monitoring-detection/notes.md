@@ -40,7 +40,8 @@ Pengujian dilakukan dengan mensimulasikan tiga kondisi autentikasi yaitu :
    ip a
    ```
    
-   ![img](.png)
+   ![img](screenshots/IP Kali.png)
+   
 ### Step 2 - Cek SSH Service
   Tujuannya untuk memastikan SSH service berjalan dengan status active (running). 
   #### Command :
@@ -48,7 +49,7 @@ Pengujian dilakukan dengan mensimulasikan tiga kondisi autentikasi yaitu :
   sudo systemctl status ssh
   ```
   
-   ![img](.png)
+   ![img](screenshots/IP Kali.png)
 
 ### Step 3 - Cek Authentication Log
    Memastikan file authentication log tersedia. File ini digunakan untuk menyimpan informasi aktivitas autentikasi pada sistem Linux.
