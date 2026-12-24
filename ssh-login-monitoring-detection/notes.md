@@ -49,7 +49,7 @@ Pengujian dilakukan dengan mensimulasikan tiga kondisi autentikasi yaitu :
   sudo systemctl status ssh
   ```
   
-   ![img](screenshots/IP Kali.png)
+   ![img](screenshots/SSH%20Service.png)
 
 ### Step 3 - Cek Authentication Log
    Memastikan file authentication log tersedia. File ini digunakan untuk menyimpan informasi aktivitas autentikasi pada sistem Linux.
@@ -58,7 +58,7 @@ Pengujian dilakukan dengan mensimulasikan tiga kondisi autentikasi yaitu :
    ls -l /var/log/auth.log
    ```
 
-   ![img](.png)
+  ![img](screenshots/Authentication%20Log.png)
 
  ### Step 4 - Test Connection
  Memastikan pengujian koneksi dari Windows 11 menggunakan Powershell.
@@ -66,6 +66,8 @@ Pengujian dilakukan dengan mensimulasikan tiga kondisi autentikasi yaitu :
    ```bash
    ping 10.10.10.16
    ```
+
+![img](screenshots/Test%20Connection.png)
 
  ---
 
