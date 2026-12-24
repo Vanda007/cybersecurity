@@ -186,3 +186,23 @@ Setelah melakukan SSH login simulation dilanjutkan pemeriksaan authentication lo
 - Accepted password for kali → Ada percobaan login ke user kali yang berhasil
 - from 10.10.10.1 port 35742 ssh2 → 10.10.10.1 (IP pengirim/penyerang), port 35742 (Port acak di sisi pengirim yang dipakai untuk koneksi), ssh2 (SSH versi 2)
 
+---
+
+## 📋 Incident Assesment
+### Finding 1 - Invalid Username
+- Severity : Low
+- Event : Failed SSH Authentication
+- Assessment : Terdapat percobaan login menggunakan username yang tidak terdaftar
+- Recommendation : Monitor aktivitas autentikasi berikutnya
+
+### Finding 2 - Incorrect Password
+- Severity : Low
+- Event : Failed SSH Authentication
+- Assessment : Terdapat percobaan login menggunakan usernamer valid dengan password yang salah
+- Recommendation : Monitor apabila terdapat percobaan gagal berulang dari source IP yang sama
+
+### Finding 3 - Successful Login
+- Severity : Low 
+- Event : Successful SSH Authentication
+- Assessment : Login berhasil menggunakan akun yang valid
+- Recommendation : Pastikan aktivitas login sesuai dengan pengguna yang berwenang
