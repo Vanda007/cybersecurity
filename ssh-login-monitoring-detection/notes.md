@@ -126,6 +126,7 @@ Setelah melakukan SSH login simulation dilanjutkan pemeriksaan authentication lo
   ```bash
   sudo grep -i "Failed password" /var/log/auth.log
   ```
+  
   Menghitung jumlah aktivitas login yang gagal
   ```bash
   sudo grep -c "Failed password" /var/log/auth.log
@@ -133,4 +134,27 @@ Setelah melakukan SSH login simulation dilanjutkan pemeriksaan authentication lo
   [gambar ss]
   
 #### - Detect Successful Login
+   Mencari aktivitas autentikasi SSH yang berhasil
+   ```bash
+   sudo grep -i "Accepted" /var/log/auth.log
+   ```
+
+   Menghitung jumlah aktivitas login yang berhasil
+   ```bash
+   sudo grep -c "Accepted" /var/log/auth.log
+   ```
+   [gambar ss]
+   
+---
+
+## 🕵️ Investigation Findings
+| Timestamp | Source IP | Username | Event | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-24 15:40:37 | 10.10.10.1 | hacker | Invalid user | Failed |
+| 2026-12-24 15:40:44 | 10.10.10.1 | hacker | Invalid user | Failed |
+| 2026-12-24 15:40:53 | 10.10.10.1 | hacker | Invalid user | Failed |
+| 2026-12-24 15:53:51 | 10.10.10.1 | kali | Wrong password | Failed |
+| 2026-12-24 15:54:01 | 10.10.10.1 | kali | Wrong password | Failed |
+| 2026-12-24 15:54:15 | 10.10.10.1 | kali | Wrong password | Failed |
+| 2026-12-24 16:02:22 | 10.10.10.1 | kali | Accepted password | Success |
 
