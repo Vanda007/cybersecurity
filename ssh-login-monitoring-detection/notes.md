@@ -30,4 +30,15 @@ Pengujian dilakukan dengan mensimulasikan tiga kondisi autentikasi yaitu :
 | Log File | `/var/log/auth.log` |
 | Monitoring Tool | Linux Terminal |
 
+---
 
+## ⚙️ Lab Preparation
+### Step 1 - Cek IP Address
+   Memeriksa alamat IP Kali Linux
+   #### Command :
+   ```bash
+   ip a
+   ```
+   
+   ![img](.png)
+### Step 2 - Cek SSH Service
