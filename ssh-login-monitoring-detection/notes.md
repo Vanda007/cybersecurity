@@ -8,3 +8,11 @@ Pengujian dilakukan dengan mensimulasikan tiga kondisi autentikasi yaitu :
 - Successful login menggunakan username dan password yang benar
 
 ---
+
+## 🎯 Tujuan
+-	Memahami proses autentikasi SSH 
+- Mendeteksi aktivitas SSH login yang gagal dan berhasil
+- Menganalisis authentication log pada Linux
+- Mengidentifikasi username dan source IP address
+- Melakukan investigasi terhadap aktivitas autentikasi
+- Menetukan tingkat severity berdasarkan hasil analisis
