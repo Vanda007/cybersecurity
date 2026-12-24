@@ -34,7 +34,7 @@ Pengujian dilakukan dengan mensimulasikan tiga kondisi autentikasi yaitu :
 
 ## ⚙️ Lab Preparation
 ### Step 1 - Cek IP Address
-   Memeriksa alamat IP Kali Linux
+   Memeriksa alamat IP Kali Linux.
    #### Command :
    ```bash
    ip a
@@ -42,13 +42,28 @@ Pengujian dilakukan dengan mensimulasikan tiga kondisi autentikasi yaitu :
    
    ![img](.png)
 ### Step 2 - Cek SSH Service
-  Tujuannya untuk memastikan SSH service berjalan dengan status active (running) 
-  ### Command :
+  Tujuannya untuk memastikan SSH service berjalan dengan status active (running). 
+  #### Command :
   ```bash
   sudo systemctl status ssh
   ```
   
    ![img](.png)
 
+### Step 3 - Cek Authentication Log
+   Memastikan file authentication log tersedia. File ini digunakan untuk menyimpan informasi aktivitas autentikasi pada sistem Linux.
+   #### Command :
+   ```bash
+   ls -l /var/log/auth.log
+   ```
 
-  
+   ![img](.png)
+
+ ### Step 4 - Test Connection
+ Memastikan pengujian koneksi dari Windows 11 menggunakan Powershell.
+   #### Command :
+   ```bash
+   ping 10.10.10.16
+   ```
+ 
+ 
