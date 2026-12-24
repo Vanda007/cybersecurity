@@ -65,5 +65,11 @@ Pengujian dilakukan dengan mensimulasikan tiga kondisi autentikasi yaitu :
    ```bash
    ping 10.10.10.16
    ```
- 
- 
+
+ ---
+
+ ## 🧪 SSH Login Simulation
+ - Scenario 1 : Failed Login - Invalid Username <br>
+   Mendeteksi percobaan autentikasi menggunakan username yang tidak valid/tidak terdaftar pada sistem
+ - Scenario 2 : Failed Login - Incorrect Password
+ - Scenario 3 : Successful SSH Login
