@@ -91,4 +91,16 @@ Pengujian dilakukan dengan mensimulasikan tiga kondisi autentikasi yaitu :
    ```bash
    ssh kali@10.10.10.16
    ```
+   [gambar ss]
+   
+   #### Analysis :
+   Sistem mengenali username kali, tetapi autentikasi gagal karena password yang diberikan tidak sesuai.
+   #### Detection Result :
+   - Event : Failed SSH Login
+   - Username : kali
+   - Authentication Status : Failed
+   - Detection : Incorrect Password Attempt
+     
 ### Scenario 3 : Successful SSH Login
+Memastikan sistem dapat mencatat aktivitas autentikasi berhasil.
+
