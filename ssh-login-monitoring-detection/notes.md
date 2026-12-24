@@ -40,7 +40,7 @@ Pengujian dilakukan dengan mensimulasikan tiga kondisi autentikasi yaitu :
    ip a
    ```
    
-   ![img](screenshots/IP Kali.png)
+   ![img](screenshots/IP%20Kali.png)
    
 ### Step 2 - Cek SSH Service
   Tujuannya untuk memastikan SSH service berjalan dengan status active (running). 
