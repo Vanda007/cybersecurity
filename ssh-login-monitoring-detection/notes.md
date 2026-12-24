@@ -188,7 +188,7 @@ Setelah melakukan SSH login simulation dilanjutkan pemeriksaan authentication lo
 
 ---
 
-## 📋 Incident Assesment
+## 🚨 Incident Assesment
 ### Finding 1 - Invalid Username
 - Severity : Low
 - Event : Failed SSH Authentication
@@ -206,3 +206,23 @@ Setelah melakukan SSH login simulation dilanjutkan pemeriksaan authentication lo
 - Event : Successful SSH Authentication
 - Assessment : Login berhasil menggunakan akun yang valid
 - Recommendation : Pastikan aktivitas login sesuai dengan pengguna yang berwenang
+
+---
+
+## 📝 Conclusion
+Berdasarkan pengujian yang dilakukan, Linux berhasil mencatat aktivitas autentikasi SSH yang gagal maupun berhasil melalui file /var/log/auth.log.
+Project ini memberikan pemahaman dasar mengenai proses monitoring, detection, log analysis, dan incident assessment yang merupakan bagian dari pekerjaan SOC Analyst.
+
+---
+
+## 💡 Skill Learned
+- SSH Authentication Monitoring
+- Linux Authentication Logs
+- Failed Login Detection
+- Successful Login Detection
+- Linux Command Line
+- Log Analysis
+- Basic Incident Investigation
+- Security Event Assessment
+
+---
