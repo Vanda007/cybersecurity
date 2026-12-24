@@ -42,3 +42,13 @@ Pengujian dilakukan dengan mensimulasikan tiga kondisi autentikasi yaitu :
    
    ![img](.png)
 ### Step 2 - Cek SSH Service
+  Tujuannya untuk memastikan SSH service berjalan dengan status active (running) 
+  ### Command :
+  ```bash
+  sudo systemctl status ssh
+  ```
+  
+   ![img](.png)
+
+
+  
