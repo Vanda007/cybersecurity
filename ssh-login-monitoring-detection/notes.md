@@ -103,4 +103,20 @@ Pengujian dilakukan dengan mensimulasikan tiga kondisi autentikasi yaitu :
      
 ### Scenario 3 : Successful SSH Login
 Memastikan sistem dapat mencatat aktivitas autentikasi berhasil.
+   #### Command :
+   ```bash
+   ssh kali@10.10.10.16
+   ```
+   [gambar ss]
+   
+   #### Analysis :
+   Autentikasi berhasil karena username dan password sesuai dengan akun yang terdaftar pada sistem.
+   #### Detection Result :
+   - Event : Successful SSH Login
+   - Username : kali
+   - Authentication Status : Successful
+   - Detection : Incorrect Successful Authentication
+
+---
+
 
