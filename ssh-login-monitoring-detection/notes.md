@@ -69,7 +69,26 @@ Pengujian dilakukan dengan mensimulasikan tiga kondisi autentikasi yaitu :
  ---
 
  ## 🧪 SSH Login Simulation
- - Scenario 1 : Failed Login - Invalid Username <br>
-   Mendeteksi percobaan autentikasi menggunakan username yang tidak valid/tidak terdaftar pada sistem
- - Scenario 2 : Failed Login - Incorrect Password
- - Scenario 3 : Successful SSH Login
+ ### Scenario 1 : Failed Login - Invalid Username <br>
+   Mendeteksi percobaan autentikasi menggunakan username yang tidak valid/tidak terdaftar pada sistem.
+   #### Command :
+   ```bash
+   ssh hacker@10.10.10.16
+   ```
+   [gambar ss]
+   
+   #### Analysis :
+   Sistem menerima permintaan autentikasi menggunakan username hacker. Karena username tersebut. tidak terdaftar, proses autentikasi gagal.
+   #### Detection Result :
+   - Event : Failed SSH Login
+   - Username : hacker
+   - Authentication Status : Failed
+   - Detection : Invalid User Attempt
+   
+### Scenario 2 : Failed Login - Incorrect Password
+   Mendeteksi percobaan login menggunakan username  valid tetapi password yang dimasukkan salah.
+   #### Command :
+   ```bash
+   ssh kali@10.10.10.16
+   ```
+### Scenario 3 : Successful SSH Login
